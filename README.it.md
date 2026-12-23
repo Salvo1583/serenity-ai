@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=MarketMosaic&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Opinioni%2C%20fatti%20e%20capitali%3A%20i%20mercati%20ricomposti&descSize=18&descAlignY=58" alt="MarketMosaic" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=MarketGraph&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Opinioni%2C%20fatti%20e%20capitali%20dei%20mercati%2C%20collegati&descSize=18&descAlignY=58" alt="MarketGraph" width="100%" />
 </p>
 
 <p align="center"><a href="README.md">🇬🇧 English</a> · <b>🇮🇹 Italiano</b></p>
@@ -14,9 +14,9 @@
 
 ## 🧭 Panoramica
 
-**MarketMosaic** raccoglie quello che analisti, testate, istituzioni e aziende dicono sui mercati, ci aggiunge quello che fanno davvero i capitali informati e trasforma tutto in un quadro strutturato e interrogabile.
+**MarketGraph** raccoglie quello che analisti, testate, istituzioni e aziende dicono sui mercati, ci aggiunge quello che fanno davvero i capitali informati e trasforma tutto in un quadro strutturato e interrogabile.
 
-Il nome viene dalla *mosaic theory* dell'analisi finanziaria: tanti piccoli tasselli pubblici, nessuno decisivo da solo, che acquistano senso una volta messi insieme. In fila nel tempo mostrano **chi prende posizione**, **di cosa si comincia a parlare**, **chi cambia idea**, **cosa è successo davvero** e, con i prezzi, **chi aveva ragione**.
+Il nome viene dai collegamenti: persone, titoli, temi, eventi e catene di fornitura, uniti tra loro invece che letti uno per uno. In fila nel tempo mostrano **chi prende posizione**, **di cosa si comincia a parlare**, **chi cambia idea**, **cosa è successo davvero** e, con i prezzi, **chi aveva ragione**.
 
 Non è un generatore di segnali: è uno strumento di ricerca su cui ragionare.
 
@@ -75,7 +75,7 @@ Il database si ricostruisce da zero a partire dall'archivio grezzo e dalle class
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
 
 > [!IMPORTANT]
-> MarketMosaic è uno strumento di ricerca. Non fornisce consulenza finanziaria.
+> MarketGraph è uno strumento di ricerca. Non fornisce consulenza finanziaria.
 
 ## 📬 Contatti
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=MarketMosaic&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Market%20opinions%2C%20facts%20and%20money%20flows%2C%20pieced%20together&descSize=18&descAlignY=58" alt="MarketMosaic" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=180&section=header&text=MarketGraph&fontSize=40&fontColor=ffffff&fontAlignY=36&desc=Connecting%20market%20opinions%2C%20facts%20and%20money%20flows&descSize=18&descAlignY=58" alt="MarketGraph" width="100%" />
 </p>
 
 <p align="center"><b>🇬🇧 English</b> · <a href="README.it.md">🇮🇹 Italiano</a></p>
@@ -14,9 +14,9 @@
 
 ## 🧭 Overview
 
-**MarketMosaic** collects what analysts, news desks, policymakers and companies say about the markets, adds what informed money actually does, and turns it all into one structured, queryable picture.
+**MarketGraph** collects what analysts, news desks, policymakers and companies say about the markets, adds what informed money actually does, and turns it all into one structured, queryable picture.
 
-The name comes from the *mosaic theory* of investment analysis: many small public pieces, none decisive alone, that make sense once they are put together. Lined up over time, they show **who is taking a position**, **what people are starting to talk about**, **who changed their mind**, **what actually happened** and, with prices, **who was right**.
+The name comes from the connections: people, stocks, themes, events and supply chains, linked to one another instead of read one by one. Lined up over time, they show **who is taking a position**, **what people are starting to talk about**, **who changed their mind**, **what actually happened** and, with prices, **who was right**.
 
 It is not a signal generator: it is a research tool to reason on.
 
@@ -75,7 +75,7 @@ The database can be rebuilt from scratch from the raw archive and the saved clas
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
 
 > [!IMPORTANT]
-> MarketMosaic is a research tool. It does not provide financial advice.
+> MarketGraph is a research tool. It does not provide financial advice.
 
 ## 📬 Contact
 
